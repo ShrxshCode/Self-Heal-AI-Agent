@@ -8,7 +8,7 @@ class Settings:
 
     @classmethod
     def validate_config(cls):
-        if not cls.GEMINI_API_KEY or cls.GEMINI_API_KEY == "AI.Ab8RN6ItKOwr02U8g1zshjgXYztugfqqu9rqiwuAWopWk56TXg":
+        if not cls.GEMINI_API_KEY or cls.GEMINI_API_KEY == "":
             raise ValueError(
                 "CRITICAL ERROR: GEMINI_API_KEY is missing or unconfigured in your .env file!\n"
                 "Please add a valid Gemini API key to proceed."
